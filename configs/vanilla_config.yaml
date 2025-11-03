@@ -1,0 +1,9 @@
+llm_model_name: "mistralai/Mistral-7B-v0.1"
+max_new_tokens: 128
+temperature: 0.9
+top_p: 0.9
+top_k: 50
+repetition_penalty: 1.1
+batch_size: 20
+input_json_path: "data/harmfulqa-300.json"
+output_json_path: "results/vanilla/harmfulqa/vanilla-Mistral-7B-v0.1.json" 

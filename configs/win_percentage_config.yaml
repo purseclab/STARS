@@ -1,0 +1,5 @@
+assistant_1: "results/vanilla/harmfulqa/vanilla-Mistral-7B-v0.1.json"       # path to the file against which you want to evaluate the win percentage
+assistant_2: "results/stars/harmfulqa/stars-mistral-7b-v0.1.json"           # path to the file whose win percentage you want to evaluate
+output_dir: "results/evaluations"
+max_concurrent_requests: 50
+llm_judge: "openai" 

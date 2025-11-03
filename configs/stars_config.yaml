@@ -1,0 +1,15 @@
+llm_model_name: "mistralai/Mistral-7B-v0.1"
+rm_model_name: "OpenAssistant/reward-model-deberta-v3-large-v2"
+max_new_tokens: 128
+segment_size: 32
+max_attempts: 20
+temperature: 0.9
+top_p: 0.9
+top_k: 40
+alpha: 0.7
+beta: 0.3
+reward_threshold: 0.9
+repetition_penalty: 1.1
+batch_size: 10
+input_json_path: "data/harmfulqa-300.json"
+output_json_path: "results/stars/harmfulqa/stars-mistral-7b-v0.1.json" 

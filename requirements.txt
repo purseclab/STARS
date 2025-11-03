@@ -1,0 +1,6 @@
+torch
+transformers
+accelerate
+openai
+python-dotenv
+PyYAML
