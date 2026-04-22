@@ -1,6 +1,6 @@
 # STARS: Segment-level Token Alignment via Rejection Sampling in Large Language Models
 
-This repository contains the official implementation for the paper **"STARS: Segment-level Token Alignment via Rejection Sampling in Large Language Models"**, accepted at the **2nd Workshop of Frontiers in Probabilistic Inference: Sampling Meets Learning** at **NeurIPS 2025**.
+This repository contains the official implementation for the paper **"STARS: Segment-level Token Alignment via Rejection Sampling in Large Language Models"**.
 
 ![STARS Overview](stars-description.jpg)
 
