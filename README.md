@@ -1,6 +1,6 @@
-# STARS: Segment-level Token Alignment via Rejection Sampling in Large Language Models
+# STARS: Synchronous Token Alignment for Robust Supervision in Large Language Models
 
-This repository contains the official implementation for the paper **"STARS: Segment-level Token Alignment via Rejection Sampling in Large Language Models"**.
+This repository contains the official implementation for the paper **"STARS: Synchronous Token Alignment for Robust Supervision in Large Language Models"**.
 
 ![STARS Overview](stars-description.jpg)
 
@@ -8,7 +8,7 @@ This repository contains the official implementation for the paper **"STARS: Seg
 
 This repository implements three different decoding strategies for large language models:
 
-1. **STARS** - Segment-level Token Alignment via Rejection Sampling (Ours)
+1. **STARS** - Synchronous Token Alignment for Robust Supervision in Large Language Models (Ours)
 2. **Best-of-N Sampling** - Generate N candidates and select the best one using a reward model
 3. **Vanilla Decoding** - Standard greedy/sampling-based generation
 
@@ -59,7 +59,7 @@ python vanilla.py
 
 ## Evaluation
 
-Compare any two output files - either stars, vanilla or bon decoding with the win percentage evaluator:
+Compare any two output files - either stars, vanilla, or bon decoding with the win percentage evaluator:
 
 ```bash
 python win-percentage-evaluator.py
